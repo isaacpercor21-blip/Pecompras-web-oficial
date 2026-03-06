@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Golden</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+    margin:0;
+    background:#111;
+    font-family:'Fredoka', sans-serif;
+    display:flex;
+    justify-content:center;
+}
+
+/* CONTENEDOR TIPO IPHONE */
+.contenedor{
+    width:390px;
+    height:844px;
+    position:relative;
+    overflow:hidden;
+    background:url("imagenes/fondocubos.png") center/cover no-repeat;
+}
+
+/* CAPA INTERNA */
+.capa{
+    padding:20px;
+    text-align:center;
+    height:100%;
+    overflow-y:auto;
+}
+
+/* HAMBURGUESA */
+#check{ display:none; }
+
+.btn-hamburguesa{
+    position:absolute;
+    top:20px;
+    left:20px;
+    font-size:24px;
+    cursor:pointer;
+    background:black;
+    color:white;
+    padding:8px 12px;
+    border-radius:6px;
+    z-index:5;
+}
+
+nav{
+    position:absolute;
+    top:70px;
+    left:20px;
+    background:black;
+    padding:10px;
+    border-radius:8px;
+    display:none;
+    z-index:5;
+}
+
+nav a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:8px 15px;
+}
+
+#check:checked ~ nav{
+    display:block;
+}
+
+/* IMAGEN PERRO */
+.perro{
+    width:180px;
+    margin-top:80px;
+}
+
+/* TITULO */
+header{
+    font-size:28px;
+    background:black;
+    color:white;
+    display:inline-block;
+    padding:6px 25px;
+    margin:20px 0;
+    border-radius:6px;
+}
+
+/* TEXTO */
+.texto{
+    font-size:15px;
+    line-height:1.6;
+    color:white;
+    text-align:left;
+    background:rgba(0,0,0,0.6);
+    padding:15px;
+    border-radius:12px;
+}
+
+.texto strong{
+    font-size:16px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+<div class="capa">
+
+<input type="checkbox" id="check">
+<label for="check" class="btn-hamburguesa">☰</label>
+
+<nav>
+<a href="index.html">Inicio</a>
+<a href="seccion1.html">Golden</a>
+<a href="seccion2.html">Yorkshire</a>
+<a href="seccion3.html">Pug</a>
+</nav>
+
+<img src="imagenes/golden.png" class="perro">
+
+<header>Golden</header>
+
+<div class="texto">
+
+🏴 <strong>Son originarios de Escocia</strong><br>
+La raza fue desarrollada en el siglo XIX por Dudley Marjoribanks, también conocido como Lord Tweedmouth, quien buscaba un perro ideal para recuperar aves en terrenos húmedos y fríos.
+<br><br>
+
+🏊 <strong>Tienen patas palmeadas</strong><br>
+Sus patas están ligeramente unidas por membranas, lo que los convierte en excelentes nadadores. ¡A muchos Golden les encanta el agua!
+<br><br>
+
+🎬 <strong>Son estrellas de cine y TV</strong><br>
+Gracias a su inteligencia y carácter amigable, aparecen frecuentemente en películas familiares, como Air Bud.
+<br><br>
+
+🧠 <strong>Son una de las razas más inteligentes del mundo</strong><br>
+Según estudios de obediencia canina, ocupan el cuarto lugar en inteligencia funcional y obediencia, lo que los hace fáciles de entrenar.
+<br><br>
+
+💛 <strong>Tienen un “hocico suave”</strong><br>
+Fueron criados para recuperar presas sin dañarlas, por eso pueden sostener objetos delicados en la boca sin romperlos.
+
+</div>
+
+</div>
+</div>
+
+</body>
+</html>

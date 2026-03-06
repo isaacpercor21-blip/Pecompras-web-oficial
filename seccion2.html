@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yorkshire</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+    margin:0;
+    background:#111;
+    font-family:'Fredoka', sans-serif;
+    display:flex;
+    justify-content:center;
+}
+
+/* CONTENEDOR TIPO IPHONE */
+.contenedor{
+    width:390px;
+    height:844px;
+    position:relative;
+    overflow:hidden;
+    background:url("imagenes/fondopalmera.png") center/cover no-repeat;
+}
+
+/* CAPA INTERNA */
+.capa{
+    padding:20px;
+    text-align:center;
+    height:100%;
+    overflow-y:auto;
+}
+
+/* HAMBURGUESA */
+#check{ display:none; }
+
+.btn-hamburguesa{
+    position:absolute;
+    top:20px;
+    left:20px;
+    font-size:24px;
+    cursor:pointer;
+    background:black;
+    color:white;
+    padding:8px 12px;
+    border-radius:6px;
+    z-index:5;
+}
+
+nav{
+    position:absolute;
+    top:70px;
+    left:20px;
+    background:black;
+    padding:10px;
+    border-radius:8px;
+    display:none;
+    z-index:5;
+}
+
+nav a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:8px 15px;
+}
+
+#check:checked ~ nav{
+    display:block;
+}
+
+/* IMAGEN PERRO */
+.perro{
+    width:170px;
+    margin-top:80px;
+}
+
+/* TITULO */
+header{
+    font-size:28px;
+    background:black;
+    color:white;
+    display:inline-block;
+    padding:6px 25px;
+    margin:20px 0;
+    border-radius:6px;
+}
+
+/* TEXTO */
+.texto{
+    font-size:15px;
+    line-height:1.6;
+    color:white;
+    text-align:left;
+    background:rgba(0,0,0,0.6);
+    padding:15px;
+    border-radius:12px;
+}
+
+.texto strong{
+    font-size:16px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+<div class="capa">
+
+<input type="checkbox" id="check">
+<label for="check" class="btn-hamburguesa">☰</label>
+
+<nav>
+<a href="index.html">Inicio</a>
+<a href="seccion1.html">Golden</a>
+<a href="seccion2.html">Yorkshire</a>
+<a href="seccion3.html">Pug</a>
+</nav>
+
+<img src="imagenes/" class="perro">
+
+<header>Yorkshire</header>
+
+<div class="texto">
+
+🏭 <strong>No eran perros “de lujo” al inicio</strong><br>
+Aunque hoy son símbolo de elegancia, fueron criados en el siglo XIX en Reino Unido para cazar ratas en fábricas textiles de la región de Yorkshire.
+<br><br>
+
+🐭 <strong>Son cazadores por naturaleza</strong><br>
+A pesar de su tamaño mini, tienen fuerte instinto terrier. ¡No le temen a nada y pueden enfrentarse a perros mucho más grandes!
+<br><br>
+
+🎖️ <strong>Un Yorkie fue héroe de guerra</strong><br>
+Una perrita llamada Smoky sirvió en la Segunda Guerra Mundial, ayudando a pasar cables por tuberías estrechas y levantando la moral de los soldados.
+<br><br>
+
+💇‍♀️ <strong>Su pelo es parecido al cabello humano</strong><br>
+Su manto crece continuamente y casi no muda, por eso muchas personas alérgicas los prefieren (aunque ningún perro es 100% hipoalergénico).
+<br><br>
+
+👶 <strong>Son de los perros más pequeños del mundo</strong><br>
+Un ejemplar llamado Sylvia es considerado uno de los perros más pequeños registrados en la historia.
+
+</div>
+
+</div>
+</div>
+
+</body>
+</html>
